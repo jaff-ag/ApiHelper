@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiHelper", "ApiHelper\ApiHelper.csproj", "{1B4F0B66-4A77-465C-80A7-A2500C7E0709}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1B4F0B66-4A77-465C-80A7-A2500C7E0709}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1B4F0B66-4A77-465C-80A7-A2500C7E0709}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1B4F0B66-4A77-465C-80A7-A2500C7E0709}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1B4F0B66-4A77-465C-80A7-A2500C7E0709}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
